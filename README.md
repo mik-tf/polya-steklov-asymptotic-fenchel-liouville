@@ -1,7 +1,9 @@
 # Asymptotic Steklov Pólya Bounds for Smooth Convex Domains in Dimensions d >= 3 via Fenchel-Liouville Curvature Duality
 
 Author: Michaël Perreault (ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher)
-Version 1.0, 2026-12-21.
+Version 1.0.1, 2026-12-21.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25472015.svg)](https://doi.org/10.5281/zenodo.25472015)
 
 ## Summary
 

@@ -24,7 +24,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Steklov eigenvalues; Pólya's conjecture; Weyl asymptotics; Dirichlet-to-Neumann operator; Fenchel's theorem; convex domains; Lean 4.
 
-*Version 1.0, 2026-12-21. This work is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-21. DOI: [10.5281/zenodo.25472015](https://doi.org/10.5281/zenodo.25472015). CC BY 4.0.*
 
 # Introduction and Scope {#sec.intro}
 
@@ -718,7 +718,7 @@ An effective bound for $\sigma_0(\Omega)$ in terms of geometric data would requi
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/polya-steklov-asymptotic-fenchel-liouville; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/polya-steklov-asymptotic-fenchel-liouville (DOI: 10.5281/zenodo.25472015).
 
 The archived verification repository has four main directories (further files, such as the figures and the licence and citation files, sit at its top level):
 

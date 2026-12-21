@@ -24,7 +24,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Steklov eigenvalues; Pólya's conjecture; Weyl asymptotics; Dirichlet-to-Neumann operator; Fenchel's theorem; convex domains.
 
-*Version 1.0, 2026-12-21. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-21. DOI: [10.5281/zenodo.25472015](https://doi.org/10.5281/zenodo.25472015). This text is licensed under CC BY 4.0.*
 
 # From a vibrating drum to a vibrating skin {#sec.skin}
 
