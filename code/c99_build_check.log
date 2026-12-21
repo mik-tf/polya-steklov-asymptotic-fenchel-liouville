@@ -1,0 +1,7 @@
+certify_steklov_peanut_c99.c MT-401 verification record
+flags: -std=c99 -ffp-contract=off -mno-fma -fno-builtin -frounding-math -Wall -Wextra -Werror (no -lm)
+libm_linked: 0
+FMA=0 (-O0 and -O2 objdump -d verified)
+-O0 == -O2 (byte-identical sha256)
+sha256_O0: a44387834a0c4b296068f8de84594d68dee18bac05e0f79d64722df7094fe3b6
+sha256_O2: a44387834a0c4b296068f8de84594d68dee18bac05e0f79d64722df7094fe3b6

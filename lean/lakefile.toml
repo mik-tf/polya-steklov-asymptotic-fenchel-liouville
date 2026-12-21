@@ -1,0 +1,6 @@
+name = "SteklovPolya"
+version = "0.1.0"
+defaultTargets = ["SteklovPolya"]
+
+[[lean_lib]]
+name = "SteklovPolya"

@@ -1,0 +1,32 @@
+{
+  "title": "Asymptotic Steklov Pólya Bounds for Smooth Convex Domains in Dimensions d >= 3 via Fenchel-Liouville Curvature Duality",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/polya-steklov-asymptotic-fenchel-liouville",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "Asymptotic, non-effective Steklov Pólya bounds for smooth bounded convex domains in dimensions d >= 3, obtained by combining a periodic-bicharacteristic enclosure for the Dirichlet-to-Neumann operator with Fenchel-Liouville curvature duality, with exact ball values, a non-convex curvature criterion, an exterior dichotomy, and Lean 4 and interval certificates.",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Steklov eigenvalues",
+    "Pólya's conjecture",
+    "Weyl asymptotics",
+    "Dirichlet-to-Neumann operator",
+    "Fenchel's theorem",
+    "convex domains",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

@@ -1,0 +1,2 @@
+lake env leanchecker SteklovPolya
+exit status: 0 (no output on success)

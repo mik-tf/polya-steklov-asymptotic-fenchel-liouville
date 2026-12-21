@@ -1,0 +1,10 @@
+=== Build & Parity Verification (2026-12-21T01:28:09Z) ===
+Host: build host (x86_64)
+GCC: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+[PASS] certify_steklov_peanut_c99: zero libm linkage (readelf -d clean)
+[PASS] certify_steklov_peanut_c99 -O0: FMA=0
+[PASS] certify_steklov_peanut_c99 -O2: FMA=0
+[PASS] certify_steklov_peanut_c99: -O0 == -O2 byte-identical (sha256=a44387834a0c4b296068f8de84594d68dee18bac05e0f79d64722df7094fe3b6)
+[PASS] verify_steklov_constants_exact.py completed
+[PASS] results/SHA256SUMS.txt written
+ALL BUILD AND PARITY CHECKS PASSED.

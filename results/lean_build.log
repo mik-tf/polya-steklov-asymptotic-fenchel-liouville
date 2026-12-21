@@ -1,0 +1,8 @@
+info: SteklovPolya: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+✔ [2/12] Built SteklovPolya.OrderedField (16s)
+✔ [4/12] Built SteklovPolya.CurvatureDuality (5.6s)
+✔ [6/12] Built SteklovPolya.BallAsymptotics (7.2s)
+✔ [8/12] Built SteklovPolya.MasterAssembly (5.6s)
+✔ [10/12] Built SteklovPolya (2.0s)
+Build completed successfully (12 jobs).

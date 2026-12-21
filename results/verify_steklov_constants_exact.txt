@@ -1,0 +1,5 @@
+PASS 1/4: Exact dimensional constants & polynomial expansions verified for d = 3..20.
+PASS 2/4: Exact telescoping sums & all-sigma ball bounds verified for d = 3..12, m = 0..50.
+PASS 3/4: Exact d = 2 disk failure verified for m = 0..99 (N_St - W_St = -1/2 at m + 3/4).
+PASS 4/4: Exact rational 4D peanut waist curvatures verified (all five cases eps = 0, 4/10, 6/10, 7/10, 1; eps=7/10: k1=-580/169, H=-20/169 < 0).
+ALL EXACT-RATIONAL CHECKS PASSED.
